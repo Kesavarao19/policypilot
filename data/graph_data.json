@@ -1,0 +1,126 @@
+{
+    "855d8cdcb0fbc32f552bb751adaec4f4dce0bf7cbfdfac93e9adf9b759964f3f": [
+        {
+            "source": "Employees",
+            "source_type": "CATEGORY",
+            "relationship": "ARE_SALARIED_INDIVIDUALS",
+            "target": "Salaried Individuals",
+            "target_type": "TYPE",
+            "evidence": "Employees designate salaried individuals are given ongoing assignments, either part-time or full-time, and are paid on monthly basis."
+        },
+        {
+            "source": "Employees",
+            "source_type": "CATEGORY",
+            "relationship": "PAID_ON",
+            "target": "monthly basis",
+            "target_type": "TIME_UNIT",
+            "evidence": "Employees designate salaried individuals are given ongoing assignments, either part-time or full-time, and are paid on monthly basis."
+        },
+        {
+            "source": "Employees",
+            "source_type": "CATEGORY",
+            "relationship": "CONTRACTED_ON",
+            "target": "yearly basis",
+            "target_type": "TIME_UNIT",
+            "evidence": "They will be contracted on yearly basis subject to periodic evaluations and performance assessments."
+        },
+        {
+            "source": "Employees",
+            "source_type": "CATEGORY",
+            "relationship": "SUBJECT_TO",
+            "target": "periodic evaluations and performance assessments",
+            "target_type": "EVALUATION",
+            "evidence": "They will be contracted on yearly basis subject to periodic evaluations and performance assessments."
+        },
+        {
+            "source": "Employees",
+            "source_type": "CATEGORY",
+            "relationship": "RESPONSIBILITY_TOWARDS",
+            "target": "day to day functioning",
+            "target_type": "RESPONSIBILITY",
+            "evidence": "They will have the responsibility towards the day to day functioning and/or in any one of more ongoing/prospective projects of the organization."
+        },
+        {
+            "source": "Employees",
+            "source_type": "CATEGORY",
+            "relationship": "RESPONSIBILITY_TOWARDS",
+            "target": "ongoing/prospective projects",
+            "target_type": "RESPONSIBILITY",
+            "evidence": "They will have the responsibility towards the day to day functioning and/or in any one of more ongoing/prospective projects of the organization."
+        },
+        {
+            "source": "Employees",
+            "source_type": "CATEGORY",
+            "relationship": "CLASSIFIED_IN",
+            "target": "Management Category",
+            "target_type": "CATEGORY",
+            "evidence": "All the employees of the organization are classified into Management Category, Professional Category and Support Categories."
+        },
+        {
+            "source": "Employees",
+            "source_type": "CATEGORY",
+            "relationship": "CLASSIFIED_IN",
+            "target": "Professional Category",
+            "target_type": "CATEGORY",
+            "evidence": "All the employees of the organization are classified into Management Category, Professional Category and Support Categories."
+        }
+    ],
+    "f931e3e8c139866c19dc600339b56cd08a3c92b8e6b73cc6b64ac3971bc37486": [
+        {
+            "source": "EMPLOYEES",
+            "source_type": "ENTITY",
+            "relationship": "CLASSIFIED_INTO",
+            "target": "Management Category",
+            "target_type": "CATEGORY",
+            "evidence": "All the employees of the organization are classified into Management Category, Professional Category and Support Categories."
+        },
+        {
+            "source": "EMPLOYEES",
+            "source_type": "ENTITY",
+            "relationship": "CLASSIFIED_INTO",
+            "target": "Professional Category",
+            "target_type": "CATEGORY",
+            "evidence": "All the employees of the organization are classified into Management Category, Professional Category and Support Categories."
+        },
+        {
+            "source": "EMPLOYEES",
+            "source_type": "ENTITY",
+            "relationship": "CLASSIFIED_INTO",
+            "target": "Support Categories",
+            "target_type": "CATEGORY",
+            "evidence": "All the employees of the organization are classified into Management Category, Professional Category and Support Categories."
+        },
+        {
+            "source": "CONSULTANTS",
+            "source_type": "ENTITY",
+            "relationship": "HIRED_BY",
+            "target": "NGO",
+            "target_type": "ORGANIZATION",
+            "evidence": "Consultants are professional experts hired by NGO on short-term basis only for the completion of specific tasks and assignments related to NGO or one or more of its projects."
+        },
+        {
+            "source": "CONSULTANTS",
+            "source_type": "ENTITY",
+            "relationship": "NOT_CONSIDERED_AS",
+            "target": "FULL_TIME_OR_PART_TIME_EMPLOYEES",
+            "target_type": "EMPLOYEE_TYPE",
+            "evidence": "They will not be considered as full-time or part-time employees of the organization."
+        },
+        {
+            "source": "CONSULTANTS",
+            "source_type": "ENTITY",
+            "relationship": "PAID_ON",
+            "target": "DAILY_MONTHLY_WEEKLY",
+            "target_type": "PAYMENT_BASIS",
+            "evidence": "They will be paid on daily/monthly/weekly basis depending upon the nature of their assignment."
+        },
+        {
+            "source": "CONSULTANTS",
+            "source_type": "ENTITY",
+            "relationship": "RECEIVE",
+            "target": "CONTRACTS",
+            "target_type": "DOCUMENT",
+            "evidence": "Separate and limited contracts, defining their job description, timeline, deliverables, reporting procedures and payment details will be issued to consultants."
+        }
+    ]
+}

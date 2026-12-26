@@ -1,0 +1,365 @@
+[
+    {
+        "question_id": "Q01",
+        "question": "What is the annual leave policy?",
+        "category": "leave",
+        "expected_answer": "12 working days of paid leave per year, with a stated monthly accrual of 1.5 working days.",
+        "generated_answer": "**Annual leave policy**\n\nAll employees of the NGO are entitled to **12 working days of paid leave per year**. This leave is accrued monthly at a rate of 1.5 working days. In addition, employees receive **12 days of paid leave for public holidays** each year, which are specified in advance by the President in consultation with staff members.  \n\n[Source 1]",
+        "sources": [
+            {
+                "reference": "Source 1",
+                "document": "HR_Policy.pdf",
+                "pages": [
+                    8
+                ],
+                "type": "document",
+                "evidence": "1.7.2 Mode of Transport\n\nNGO will pay only surface transport as far as possible, i.e. Train/bus. If any individual is using personal vehicle for NGO related work, they can be reimbursed the actual fuel cost based upon the mileage. Some maintenance will also be awarded if required. However, the private transport must be shared by more than one NGO member or employee.\n\n1.7 Leave and Holidays\n\n1.7.1 Leave\n\nAll employees of NGO are entitled to 12 working days off as paid leave per year. This leave is accured monthly at the rate of 1.5 working days.\n\n1.7.2 Holidays\n\nAll employees are entitled to 12 days of paid leave due to public holidays. Public holidays are specified in advance by the President in consultation with staff members."
+            }
+        ],
+        "correctness": 1.0,
+        "faithfulness": 1.0,
+        "completeness": 1.0,
+        "citation_correctness": 1.0,
+        "hallucination": false,
+        "citation_status": "references_valid",
+        "citation_validity": 1,
+        "judge_explanation": "The generated answer correctly states the 12 working days of paid leave per year and the 1.5 days monthly accrual, matching the expected answer. It also includes an additional statement about 12 days of paid leave for public holidays, which is not contradicted by the expected answer and is supported by the cited evidence. All factual claims are backed by the provided source, and no unsupported claims are present. Thus the answer is fully correct, faithful, complete, and properly cited.",
+        "retrieval_time": 1.245,
+        "generation_time": 43.975,
+        "total_time": 45.22,
+        "input_tokens": 1069,
+        "output_tokens": 141,
+        "total_tokens": 1210,
+        "judge_tokens": 1093,
+        "judge_time": 43.4019,
+        "maximum_hop": 1,
+        "final_expanded_relationships": 0
+    },
+    {
+        "question_id": "Q02",
+        "question": "How many paid public holidays are employees entitled to?",
+        "category": "holidays",
+        "expected_answer": "12 paid public holidays.",
+        "generated_answer": "Employees are entitled to **12 paid public holidays per year**【Source 1】【Source 3】.",
+        "sources": [],
+        "correctness": 1.0,
+        "faithfulness": 0.0,
+        "completeness": 1.0,
+        "citation_correctness": 0.0,
+        "hallucination": true,
+        "citation_status": "missing_citations",
+        "citation_validity": 0,
+        "judge_explanation": "The answer correctly states 12 paid public holidays, matching the expected answer. However, no evidence is cited to support the claim, so faithfulness and citation correctness are zero. The answer is complete for the question asked. The claim is unsupported by supplied evidence, so it is considered a hallucination.",
+        "retrieval_time": 0.485,
+        "generation_time": 42.939,
+        "total_time": 43.424,
+        "input_tokens": 1054,
+        "output_tokens": 47,
+        "total_tokens": 1101,
+        "judge_tokens": 703,
+        "judge_time": 42.9146,
+        "maximum_hop": 1,
+        "final_expanded_relationships": 0
+    },
+    {
+        "question_id": "Q03",
+        "question": "Who specifies public holidays?",
+        "category": "holidays",
+        "expected_answer": "The President in consultation with staff members.",
+        "generated_answer": "Public holidays are specified in advance by the President, in consultation with staff members. [Source 1]",
+        "sources": [
+            {
+                "reference": "Source 1",
+                "document": "HR_Policy.pdf",
+                "pages": [
+                    8
+                ],
+                "type": "document",
+                "evidence": "1.7.2 Mode of Transport\n\nNGO will pay only surface transport as far as possible, i.e. Train/bus. If any individual is using personal vehicle for NGO related work, they can be reimbursed the actual fuel cost based upon the mileage. Some maintenance will also be awarded if required. However, the private transport must be shared by more than one NGO member or employee.\n\n1.7 Leave and Holidays\n\n1.7.1 Leave\n\nAll employees of NGO are entitled to 12 working days off as paid leave per year. This leave is accured monthly at the rate of 1.5 working days.\n\n1.7.2 Holidays\n\nAll employees are entitled to 12 days of paid leave due to public holidays. Public holidays are specified in advance by the President in consultation with staff members."
+            }
+        ],
+        "correctness": 1.0,
+        "faithfulness": 1.0,
+        "completeness": 1.0,
+        "citation_correctness": 1.0,
+        "hallucination": false,
+        "citation_status": "references_valid",
+        "citation_validity": 1,
+        "judge_explanation": "The generated answer correctly states that public holidays are specified by the President in consultation with staff members, matching the expected answer. The cited evidence from Source 1 explicitly contains the same statement, supporting the claim. All essential information is present and no unsupported claims are made.",
+        "retrieval_time": 0.587,
+        "generation_time": 43.015,
+        "total_time": 43.602,
+        "input_tokens": 1047,
+        "output_tokens": 110,
+        "total_tokens": 1157,
+        "judge_tokens": 845,
+        "judge_time": 0.6296,
+        "maximum_hop": 1,
+        "final_expanded_relationships": 1
+    },
+    {
+        "question_id": "Q04",
+        "question": "What is the standard probation period?",
+        "category": "probation",
+        "expected_answer": "Three months.",
+        "generated_answer": "The standard probation period for all new employees is **three months**【Source 1】.",
+        "sources": [],
+        "correctness": 1.0,
+        "faithfulness": 0.0,
+        "completeness": 1.0,
+        "citation_correctness": 0.0,
+        "hallucination": true,
+        "citation_status": "missing_citations",
+        "citation_validity": 0,
+        "judge_explanation": "The answer correctly states the standard probation period as three months, matching the expected answer. However, no cited evidence is provided to support the claim, so faithfulness and citation correctness are zero. The answer is complete in content but lacks evidence, leading to a hallucination flag.",
+        "retrieval_time": 0.469,
+        "generation_time": 42.948,
+        "total_time": 43.417,
+        "input_tokens": 1046,
+        "output_tokens": 44,
+        "total_tokens": 1090,
+        "judge_tokens": 682,
+        "judge_time": 43.2215,
+        "maximum_hop": 0,
+        "final_expanded_relationships": 0
+    },
+    {
+        "question_id": "Q05",
+        "question": "Can the probation period be extended?",
+        "category": "probation",
+        "expected_answer": "In exceptional cases, the probation period can be extended up to six months.",
+        "generated_answer": "Yes. The policy states that the standard probation period is three months, but it may be extended to six months in exceptional cases.  \n\n- “Exceptionally, the probation period may be extended to six months.” [Source 1]  \n- Graph Source 1 confirms the extendable period: EXTENDABLE_TO → SIX MONTHS. [Graph Source 1]",
+        "sources": [
+            {
+                "reference": "Source 1",
+                "document": "HR_Policy.pdf",
+                "pages": [
+                    7
+                ],
+                "type": "document",
+                "evidence": "1.6.2 Probationary Period\n\nA probation period of three months shall apply to all new employees from the date of hire. Exceptionally, the probation period may be extended to six months. In case, if a new employee fails to perform in accordance to expectations of NGO staff/board, he/she will be given a notice, terminating the contract at the end of the probationary period.\n\n1.6.3 Staff orientation\n\nAll new employees will get an orientation about the organization’s mission and strategies, its structure and the staff within it, the policies and conditions of employment, the internal rules and regulations, etc.\n\n1.6.4 Remuneration"
+            },
+            {
+                "reference": "Graph Source 1",
+                "document": "HR_Policy.pdf",
+                "pages": [
+                    5,
+                    6,
+                    7
+                ],
+                "type": "knowledge_graph",
+                "evidence": "Exceptionally, the probation period may be extended to six months."
+            }
+        ],
+        "correctness": 1.0,
+        "faithfulness": 1.0,
+        "completeness": 1.0,
+        "citation_correctness": 1.0,
+        "hallucination": false,
+        "citation_status": "references_valid",
+        "citation_validity": 1,
+        "judge_explanation": "The generated answer correctly states that the probation period can be extended up to six months, matching the expected answer. The claim is supported by the cited evidence from Source 1, which explicitly contains the same wording. All essential information is present, and no unsupported claims are made.",
+        "retrieval_time": 1.265,
+        "generation_time": 43.18,
+        "total_time": 44.446,
+        "input_tokens": 1052,
+        "output_tokens": 106,
+        "total_tokens": 1158,
+        "judge_tokens": 987,
+        "judge_time": 0.7253,
+        "maximum_hop": 1,
+        "final_expanded_relationships": 0
+    },
+    {
+        "question_id": "Q06",
+        "question": "What are the normal office working hours?",
+        "category": "working_hours",
+        "expected_answer": "9:30 AM to 5:30 PM.",
+        "generated_answer": "The normal office working hours are from **09:30 am to 05:30 pm** each day.  \n[Source 1] [Graph Source 2]",
+        "sources": [],
+        "correctness": 1.0,
+        "faithfulness": 0.0,
+        "completeness": 1.0,
+        "citation_correctness": 0.0,
+        "hallucination": true,
+        "citation_status": "missing_citations",
+        "citation_validity": 0,
+        "judge_explanation": "The answer correctly states the normal office hours as 9:30 am to 5:30 pm, matching the expected answer and covering all required information. However, no cited evidence is provided to support the claim, so faithfulness and citation correctness are zero. Because the factual claim is presented without any supporting evidence, it is considered a hallucination.",
+        "retrieval_time": 0.615,
+        "generation_time": 42.909,
+        "total_time": 43.524,
+        "input_tokens": 989,
+        "output_tokens": 71,
+        "total_tokens": 1060,
+        "judge_tokens": 758,
+        "judge_time": 0.7329,
+        "maximum_hop": 1,
+        "final_expanded_relationships": 0
+    },
+    {
+        "question_id": "Q07",
+        "question": "Who verifies and approves employee salary payments?",
+        "category": "finance",
+        "expected_answer": "The Treasurer checks the payroll and the President approves payment.",
+        "generated_answer": "The employee salary payments are verified by the Treasurer and approved by the President.  \n- The Treasurer checks the staff payroll.  \n- The President approves the payroll for payment.  \n\n[Source 1]",
+        "sources": [
+            {
+                "reference": "Source 1",
+                "document": "HR_Policy.pdf",
+                "pages": [
+                    14
+                ],
+                "type": "document",
+                "evidence": "individual are not having bank account they will be issued individual cheques.\n\nii. Staff payroll\n\nStaff payroll (salary sheet) is prepared by the Accountant as the basis of payment. The staff payroll contains information on the employees’ basic salary for the month, allowances if any, deductions and net salary payable. The staff payroll is checked by the Treasurer and approved for payment by the President.\n\niii. Advance Pay\n\nAdvance payment will not be given to the NGO’s employees."
+            }
+        ],
+        "correctness": 1.0,
+        "faithfulness": 1.0,
+        "completeness": 1.0,
+        "citation_correctness": 1.0,
+        "hallucination": false,
+        "citation_status": "references_valid",
+        "citation_validity": 1,
+        "judge_explanation": "The generated answer correctly states that the Treasurer verifies and the President approves employee salary payments, matching the expected answer. The cited evidence from Source 1 explicitly contains the same claim, so the answer is fully faithful and supported by the citation. All essential information is included, and no unsupported claims are present.",
+        "retrieval_time": 1.136,
+        "generation_time": 43.004,
+        "total_time": 44.14,
+        "input_tokens": 980,
+        "output_tokens": 87,
+        "total_tokens": 1067,
+        "judge_tokens": 838,
+        "judge_time": 0.6305,
+        "maximum_hop": 1,
+        "final_expanded_relationships": 1
+    },
+    {
+        "question_id": "Q08",
+        "question": "When should employee salaries be paid?",
+        "category": "finance",
+        "expected_answer": "Within the first seven days of the following month.",
+        "generated_answer": "Employee salaries are paid within seven days following the completion of the month.  \n[Source 1] [Graph Source 1]",
+        "sources": [
+            {
+                "reference": "Source 1",
+                "document": "HR_Policy.pdf",
+                "pages": [
+                    13
+                ],
+                "type": "document",
+                "evidence": "2.2.1 Payment by Cheque Crossed cheques will be issued for all the payments\n\n(i) Payment for Purchases\n\nPayment against purchases exceeding 1000 shall be made by cheque. (ii) Payment for Services Rendered\n\na. Payments for Staff Salaries\n\ni . Payment Calendar\n\nStaff salaries are paid within seven days following the completion of the month. Single bank statement and single cheque will be sent to the bank with the name and account numbers of staff members for depositing their salary in their respective accounts or if any"
+            },
+            {
+                "reference": "Graph Source 1",
+                "document": "HR_Policy.pdf",
+                "pages": [
+                    13,
+                    14,
+                    15,
+                    16,
+                    17
+                ],
+                "type": "knowledge_graph",
+                "evidence": "Staff salaries are paid within seven days following the completion of the month."
+            }
+        ],
+        "correctness": 1.0,
+        "faithfulness": 1.0,
+        "completeness": 1.0,
+        "citation_correctness": 1.0,
+        "hallucination": false,
+        "citation_status": "references_valid",
+        "citation_validity": 1,
+        "judge_explanation": "The generated answer correctly states that employee salaries are paid within seven days following the completion of the month, which matches the expected answer of within the first seven days of the following month. The cited evidence from Source 1 and Graph Source 1 explicitly supports this claim. All essential information is included, and no unsupported claims are present.",
+        "retrieval_time": 1.331,
+        "generation_time": 43.016,
+        "total_time": 44.347,
+        "input_tokens": 1025,
+        "output_tokens": 57,
+        "total_tokens": 1082,
+        "judge_tokens": 935,
+        "judge_time": 43.0259,
+        "maximum_hop": 1,
+        "final_expanded_relationships": 1
+    },
+    {
+        "question_id": "Q09",
+        "question": "What is the purpose of the personnel policy?",
+        "category": "personnel",
+        "expected_answer": "To define the policies, conditions, rights and obligations of NGO employees.",
+        "generated_answer": "The purpose of the Personnel Policy is to set down the policies, conditions, rights and obligations of NGO employees in relation to their duties and responsibilities as described in their job descriptions. It also ensures that employees are fully informed of any changes made by the Board of Members. [Source 1]",
+        "sources": [
+            {
+                "reference": "Source 1",
+                "document": "HR_Policy.pdf",
+                "pages": [
+                    4
+                ],
+                "type": "document",
+                "evidence": "PERSONNEL POLICY\n\n1.1 Purpose\n\nThe purpose of the Personnel Policy is to set down the policies, conditions, rights and obligations of NGO employees subject to their performing of the duties and responsibilities in their respective job descriptions.\n\nFrom the time of contract, each employee will have access to this policy, so that he/she can adhere to it with full knowledge and information.\n\nThe policies described below may at any time be subject to modification if the Board of Members of NGO deems it necessary. In such cases, employees will be fully informed of the changes made.\n\n1.2 Categories of Personnel\n\nAll personnel working for NGO are classified into following types\n\n1.2.1 Employees"
+            }
+        ],
+        "correctness": 1.0,
+        "faithfulness": 1.0,
+        "completeness": 1.0,
+        "citation_correctness": 1.0,
+        "hallucination": false,
+        "citation_status": "references_valid",
+        "citation_validity": 1,
+        "judge_explanation": "The generated answer accurately reflects the expected answer, includes all essential information, and the cited evidence directly supports the claims. No unsupported claims are present.",
+        "retrieval_time": 0.97,
+        "generation_time": 43.432,
+        "total_time": 44.402,
+        "input_tokens": 1011,
+        "output_tokens": 86,
+        "total_tokens": 1097,
+        "judge_tokens": 901,
+        "judge_time": 0.6226,
+        "maximum_hop": 1,
+        "final_expanded_relationships": 0
+    },
+    {
+        "question_id": "Q10",
+        "question": "Why is an attendance policy important?",
+        "category": "attendance",
+        "expected_answer": "It helps ensure employee attendance and accomplish organizational work.",
+        "generated_answer": "An attendance policy is important because it helps the organization ensure that employees attend work as required, which is essential for accomplishing work and maintaining operational success. A fair and consistently administered policy also sets clear expectations for employees and provides a framework for managing absenteeism, including disciplinary action for excessive absences.  \n\n[Source 1]  \n[Source 2]",
+        "sources": [
+            {
+                "reference": "Source 1",
+                "document": "HR_Policy.pdf",
+                "pages": [
+                    26
+                ],
+                "type": "document",
+                "evidence": "ATTENDANCE AND ABSENTEESIM POLICY\n\nAn effective attendance policy or absenteeism policy helps the organization to ensure employee attendance to accomplish work. Depending on the type of Work. the attendance policy or absenteeism policy may designate the number of days on which employees can he absent from work. A fair and consistently administered attendance policy or absenteeism policy is critical for success of the organization."
+            },
+            {
+                "reference": "Source 2",
+                "document": "HR_Policy.pdf",
+                "pages": [
+                    26
+                ],
+                "type": "document",
+                "evidence": "Excellent attendance is an expectation of all employees of the organization. Daily attendance is especially important for employees\n\nAttendance polices: Attendance registers are maintaining in all the places were staff is working . When the employee comes for duly they have to sign in the register. A separate moment register is maintaining in all the offices and staff will enter the date, time and the purpose they are leaving the office. In this attendance policy, the notification requirements arc stressed. Excuses are reviewed and excessive absenteeism is a disciplinary issue."
+            }
+        ],
+        "correctness": 1.0,
+        "faithfulness": 1.0,
+        "completeness": 1.0,
+        "citation_correctness": 1.0,
+        "hallucination": false,
+        "citation_status": "references_valid",
+        "citation_validity": 1,
+        "judge_explanation": "The generated answer accurately reflects the expected answer, providing the same core reasoning that an attendance policy ensures employee attendance and helps accomplish organizational work. The claims made are directly supported by the cited evidence from Source 1 and Source 2, which discuss the importance of attendance for organizational success and the role of a fair, consistently administered policy. All essential information is included, and no unsupported claims are present.",
+        "retrieval_time": 0.533,
+        "generation_time": 43.152,
+        "total_time": 43.684,
+        "input_tokens": 978,
+        "output_tokens": 88,
+        "total_tokens": 1066,
+        "judge_tokens": 1140,
+        "judge_time": 43.3596,
+        "maximum_hop": 0,
+        "final_expanded_relationships": 0
+    }
+]

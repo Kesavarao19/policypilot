@@ -1,0 +1,73 @@
+
+[
+    {
+        "id": "Q01",
+        "question": "What is the annual leave policy?",
+        "expected_pages": [8],
+        "expected_answer": "12 working days of paid leave per year, with a stated monthly accrual of 1.5 working days.",
+        "category": "leave"
+    },
+    {
+        "id": "Q02",
+        "question": "How many paid public holidays are employees entitled to?",
+        "expected_pages": [8],
+        "expected_answer": "12 paid public holidays.",
+        "category": "holidays"
+    },
+    {
+        "id": "Q03",
+        "question": "Who specifies public holidays?",
+        "expected_pages": [8],
+        "expected_answer": "The President in consultation with staff members.",
+        "category": "holidays"
+    },
+    {
+        "id": "Q04",
+        "question": "What is the standard probation period?",
+        "expected_pages": [7],
+        "expected_answer": "Three months.",
+        "category": "probation"
+    },
+    {
+        "id": "Q05",
+        "question": "Can the probation period be extended?",
+        "expected_pages": [7],
+        "expected_answer": "In exceptional cases, the probation period can be extended up to six months.",
+        "category": "probation"
+    },
+    {
+        "id": "Q06",
+        "question": "What are the normal office working hours?",
+        "expected_pages": [7],
+        "expected_answer": "9:30 AM to 5:30 PM.",
+        "category": "working_hours"
+    },
+    {
+        "id": "Q07",
+        "question": "Who verifies and approves employee salary payments?",
+        "expected_pages": [14],
+        "expected_answer": "The Treasurer checks the payroll and the President approves payment.",
+        "category": "finance"
+    },
+    {
+        "id": "Q08",
+        "question": "When should employee salaries be paid?",
+        "expected_pages": [13],
+        "expected_answer": "Within the first seven days of the following month.",
+        "category": "finance"
+    },
+    {
+        "id": "Q09",
+        "question": "What is the purpose of the personnel policy?",
+        "expected_pages": [4],
+        "expected_answer": "To define the policies, conditions, rights and obligations of NGO employees.",
+        "category": "personnel"
+    },
+    {
+        "id": "Q10",
+        "question": "Why is an attendance policy important?",
+        "expected_pages": [26],
+        "expected_answer": "It helps ensure employee attendance and accomplish organizational work.",
+        "category": "attendance"
+    }
+]

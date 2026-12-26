@@ -1,0 +1,10 @@
+venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+qdrant_data/
+data/*.pdf
+*.pyc
+data/steps_graph_data.json
+data/failed_graph_chunks.json
+data/*.tmp

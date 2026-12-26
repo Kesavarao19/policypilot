@@ -1,0 +1,5 @@
+configuration,total_questions,hit_at_1,hit_at_3,mrr_at_3,recall_at_3,average_retrieval_time,average_graph_count,questions_with_expansion,questions_with_final_expansion,questions_with_two_hops
+vector_only,10,0.9,0.9,0.9,0.9,0.0147,0,0,0,0
+hybrid,10,0.9,0.9,0.9,0.9,0.3125,4.1,0,0,0
+hybrid_rerank,10,1,1,1.0,1.0,0.4959,2.9,0,0,0
+complete,10,1,1,1.0,1.0,0.5212,3,8,3,0

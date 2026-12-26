@@ -1,0 +1,1000 @@
+[
+    {
+        "configuration": "vector_only",
+        "question_id": "Q01",
+        "question": "What is the annual leave policy?",
+        "category": "leave",
+        "expected_pages": [
+            8
+        ],
+        "retrieved_pages": [
+            8,
+            26,
+            8,
+            8,
+            7
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.0166,
+        "document_count": 5,
+        "graph_count": 0,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "hybrid",
+        "question_id": "Q01",
+        "question": "What is the annual leave policy?",
+        "category": "leave",
+        "expected_pages": [
+            8
+        ],
+        "retrieved_pages": [
+            8,
+            26,
+            8,
+            8,
+            7,
+            9,
+            4,
+            7
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.5755,
+        "document_count": 8,
+        "graph_count": 5,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "hybrid_rerank",
+        "question_id": "Q01",
+        "question": "What is the annual leave policy?",
+        "category": "leave",
+        "expected_pages": [
+            8
+        ],
+        "retrieved_pages": [
+            8,
+            26,
+            4
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.8829,
+        "document_count": 3,
+        "graph_count": 3,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "complete",
+        "question_id": "Q01",
+        "question": "What is the annual leave policy?",
+        "category": "leave",
+        "expected_pages": [
+            8
+        ],
+        "retrieved_pages": [
+            8,
+            26,
+            4
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.9152,
+        "document_count": 3,
+        "graph_count": 3,
+        "expanded_relationships": 2,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 1
+    },
+    {
+        "configuration": "hybrid",
+        "question_id": "Q02",
+        "question": "How many paid public holidays are employees entitled to?",
+        "category": "holidays",
+        "expected_pages": [
+            8
+        ],
+        "retrieved_pages": [
+            8,
+            7,
+            8,
+            8,
+            7
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.14,
+        "document_count": 5,
+        "graph_count": 4,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "hybrid_rerank",
+        "question_id": "Q02",
+        "question": "How many paid public holidays are employees entitled to?",
+        "category": "holidays",
+        "expected_pages": [
+            8
+        ],
+        "retrieved_pages": [
+            8,
+            8,
+            7
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.3265,
+        "document_count": 3,
+        "graph_count": 3,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "complete",
+        "question_id": "Q02",
+        "question": "How many paid public holidays are employees entitled to?",
+        "category": "holidays",
+        "expected_pages": [
+            8
+        ],
+        "retrieved_pages": [
+            8,
+            8,
+            7
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.3549,
+        "document_count": 3,
+        "graph_count": 3,
+        "expanded_relationships": 1,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 1
+    },
+    {
+        "configuration": "vector_only",
+        "question_id": "Q02",
+        "question": "How many paid public holidays are employees entitled to?",
+        "category": "holidays",
+        "expected_pages": [
+            8
+        ],
+        "retrieved_pages": [
+            8,
+            7,
+            8,
+            8,
+            7
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.0177,
+        "document_count": 5,
+        "graph_count": 0,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "hybrid_rerank",
+        "question_id": "Q03",
+        "question": "Who specifies public holidays?",
+        "category": "holidays",
+        "expected_pages": [
+            8
+        ],
+        "retrieved_pages": [
+            8,
+            8,
+            7
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.3024,
+        "document_count": 3,
+        "graph_count": 2,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "complete",
+        "question_id": "Q03",
+        "question": "Who specifies public holidays?",
+        "category": "holidays",
+        "expected_pages": [
+            8
+        ],
+        "retrieved_pages": [
+            8,
+            8,
+            7
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.327,
+        "document_count": 3,
+        "graph_count": 3,
+        "expanded_relationships": 2,
+        "final_expanded_relationships": 1,
+        "maximum_hop": 1
+    },
+    {
+        "configuration": "vector_only",
+        "question_id": "Q03",
+        "question": "Who specifies public holidays?",
+        "category": "holidays",
+        "expected_pages": [
+            8
+        ],
+        "retrieved_pages": [
+            8,
+            7,
+            8
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.0153,
+        "document_count": 3,
+        "graph_count": 0,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "hybrid",
+        "question_id": "Q03",
+        "question": "Who specifies public holidays?",
+        "category": "holidays",
+        "expected_pages": [
+            8
+        ],
+        "retrieved_pages": [
+            8,
+            7,
+            8
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.169,
+        "document_count": 3,
+        "graph_count": 2,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "complete",
+        "question_id": "Q04",
+        "question": "What is the standard probation period?",
+        "category": "probation",
+        "expected_pages": [
+            7
+        ],
+        "retrieved_pages": [
+            7,
+            10,
+            25
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.3539,
+        "document_count": 3,
+        "graph_count": 3,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "vector_only",
+        "question_id": "Q04",
+        "question": "What is the standard probation period?",
+        "category": "probation",
+        "expected_pages": [
+            7
+        ],
+        "retrieved_pages": [
+            7,
+            10,
+            25
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.0161,
+        "document_count": 3,
+        "graph_count": 0,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "hybrid",
+        "question_id": "Q04",
+        "question": "What is the standard probation period?",
+        "category": "probation",
+        "expected_pages": [
+            7
+        ],
+        "retrieved_pages": [
+            7,
+            10,
+            25
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.2009,
+        "document_count": 3,
+        "graph_count": 3,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "hybrid_rerank",
+        "question_id": "Q04",
+        "question": "What is the standard probation period?",
+        "category": "probation",
+        "expected_pages": [
+            7
+        ],
+        "retrieved_pages": [
+            7,
+            10,
+            25
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.3339,
+        "document_count": 3,
+        "graph_count": 3,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "vector_only",
+        "question_id": "Q05",
+        "question": "Can the probation period be extended?",
+        "category": "probation",
+        "expected_pages": [
+            7
+        ],
+        "retrieved_pages": [
+            7,
+            9,
+            10
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.0164,
+        "document_count": 3,
+        "graph_count": 0,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "hybrid",
+        "question_id": "Q05",
+        "question": "Can the probation period be extended?",
+        "category": "probation",
+        "expected_pages": [
+            7
+        ],
+        "retrieved_pages": [
+            7,
+            9,
+            10
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.4447,
+        "document_count": 3,
+        "graph_count": 4,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "hybrid_rerank",
+        "question_id": "Q05",
+        "question": "Can the probation period be extended?",
+        "category": "probation",
+        "expected_pages": [
+            7
+        ],
+        "retrieved_pages": [
+            7,
+            9,
+            10
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.5312,
+        "document_count": 3,
+        "graph_count": 3,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "complete",
+        "question_id": "Q05",
+        "question": "Can the probation period be extended?",
+        "category": "probation",
+        "expected_pages": [
+            7
+        ],
+        "retrieved_pages": [
+            7,
+            9,
+            10
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.6887,
+        "document_count": 3,
+        "graph_count": 3,
+        "expanded_relationships": 2,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 1
+    },
+    {
+        "configuration": "hybrid",
+        "question_id": "Q06",
+        "question": "What are the normal office working hours?",
+        "category": "working_hours",
+        "expected_pages": [
+            7
+        ],
+        "retrieved_pages": [
+            7,
+            7,
+            8,
+            25
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.1476,
+        "document_count": 4,
+        "graph_count": 4,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "hybrid_rerank",
+        "question_id": "Q06",
+        "question": "What are the normal office working hours?",
+        "category": "working_hours",
+        "expected_pages": [
+            7
+        ],
+        "retrieved_pages": [
+            7,
+            7,
+            8
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.2535,
+        "document_count": 3,
+        "graph_count": 3,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "complete",
+        "question_id": "Q06",
+        "question": "What are the normal office working hours?",
+        "category": "working_hours",
+        "expected_pages": [
+            7
+        ],
+        "retrieved_pages": [
+            7,
+            7,
+            8
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.2805,
+        "document_count": 3,
+        "graph_count": 3,
+        "expanded_relationships": 1,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 1
+    },
+    {
+        "configuration": "vector_only",
+        "question_id": "Q06",
+        "question": "What are the normal office working hours?",
+        "category": "working_hours",
+        "expected_pages": [
+            7
+        ],
+        "retrieved_pages": [
+            7,
+            7,
+            8,
+            25
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.0121,
+        "document_count": 4,
+        "graph_count": 0,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "hybrid_rerank",
+        "question_id": "Q07",
+        "question": "Who verifies and approves employee salary payments?",
+        "category": "finance",
+        "expected_pages": [
+            14
+        ],
+        "retrieved_pages": [
+            14,
+            14,
+            14
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.6728,
+        "document_count": 3,
+        "graph_count": 3,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "complete",
+        "question_id": "Q07",
+        "question": "Who verifies and approves employee salary payments?",
+        "category": "finance",
+        "expected_pages": [
+            14
+        ],
+        "retrieved_pages": [
+            14,
+            14,
+            14
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.6658,
+        "document_count": 3,
+        "graph_count": 3,
+        "expanded_relationships": 2,
+        "final_expanded_relationships": 1,
+        "maximum_hop": 1
+    },
+    {
+        "configuration": "vector_only",
+        "question_id": "Q07",
+        "question": "Who verifies and approves employee salary payments?",
+        "category": "finance",
+        "expected_pages": [
+            14
+        ],
+        "retrieved_pages": [
+            14,
+            14,
+            7,
+            4,
+            13
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.0139,
+        "document_count": 5,
+        "graph_count": 0,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "hybrid",
+        "question_id": "Q07",
+        "question": "Who verifies and approves employee salary payments?",
+        "category": "finance",
+        "expected_pages": [
+            14
+        ],
+        "retrieved_pages": [
+            14,
+            14,
+            7,
+            4,
+            13,
+            8,
+            14,
+            23
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.448,
+        "document_count": 8,
+        "graph_count": 5,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "complete",
+        "question_id": "Q08",
+        "question": "When should employee salaries be paid?",
+        "category": "finance",
+        "expected_pages": [
+            13
+        ],
+        "retrieved_pages": [
+            13,
+            7,
+            14
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.7628,
+        "document_count": 3,
+        "graph_count": 3,
+        "expanded_relationships": 2,
+        "final_expanded_relationships": 1,
+        "maximum_hop": 1
+    },
+    {
+        "configuration": "vector_only",
+        "question_id": "Q08",
+        "question": "When should employee salaries be paid?",
+        "category": "finance",
+        "expected_pages": [
+            13
+        ],
+        "retrieved_pages": [
+            7,
+            14,
+            11,
+            13,
+            8
+        ],
+        "hit_at_1": 0,
+        "hit_at_3": 0,
+        "reciprocal_rank_at_3": 0.0,
+        "recall_at_3": 0.0,
+        "retrieval_time": 0.0105,
+        "document_count": 5,
+        "graph_count": 0,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "hybrid",
+        "question_id": "Q08",
+        "question": "When should employee salaries be paid?",
+        "category": "finance",
+        "expected_pages": [
+            13
+        ],
+        "retrieved_pages": [
+            7,
+            14,
+            11,
+            13,
+            8,
+            4,
+            7,
+            8
+        ],
+        "hit_at_1": 0,
+        "hit_at_3": 0,
+        "reciprocal_rank_at_3": 0.0,
+        "recall_at_3": 0.0,
+        "retrieval_time": 0.548,
+        "document_count": 8,
+        "graph_count": 5,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "hybrid_rerank",
+        "question_id": "Q08",
+        "question": "When should employee salaries be paid?",
+        "category": "finance",
+        "expected_pages": [
+            13
+        ],
+        "retrieved_pages": [
+            13,
+            7,
+            14
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.8029,
+        "document_count": 3,
+        "graph_count": 3,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "vector_only",
+        "question_id": "Q09",
+        "question": "What is the purpose of the personnel policy?",
+        "category": "personnel",
+        "expected_pages": [
+            4
+        ],
+        "retrieved_pages": [
+            4,
+            26,
+            5,
+            24,
+            20
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.0138,
+        "document_count": 5,
+        "graph_count": 0,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "hybrid",
+        "question_id": "Q09",
+        "question": "What is the purpose of the personnel policy?",
+        "category": "personnel",
+        "expected_pages": [
+            4
+        ],
+        "retrieved_pages": [
+            4,
+            26,
+            5,
+            24,
+            20,
+            27,
+            5,
+            5
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.3159,
+        "document_count": 8,
+        "graph_count": 5,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "hybrid_rerank",
+        "question_id": "Q09",
+        "question": "What is the purpose of the personnel policy?",
+        "category": "personnel",
+        "expected_pages": [
+            4
+        ],
+        "retrieved_pages": [
+            4,
+            20,
+            26
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.5723,
+        "document_count": 3,
+        "graph_count": 3,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "complete",
+        "question_id": "Q09",
+        "question": "What is the purpose of the personnel policy?",
+        "category": "personnel",
+        "expected_pages": [
+            4
+        ],
+        "retrieved_pages": [
+            4,
+            20,
+            26
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.5764,
+        "document_count": 3,
+        "graph_count": 3,
+        "expanded_relationships": 2,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 1
+    },
+    {
+        "configuration": "hybrid",
+        "question_id": "Q10",
+        "question": "Why is an attendance policy important?",
+        "category": "attendance",
+        "expected_pages": [
+            26
+        ],
+        "retrieved_pages": [
+            26,
+            26,
+            26,
+            4,
+            9
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.1357,
+        "document_count": 5,
+        "graph_count": 4,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "hybrid_rerank",
+        "question_id": "Q10",
+        "question": "Why is an attendance policy important?",
+        "category": "attendance",
+        "expected_pages": [
+            26
+        ],
+        "retrieved_pages": [
+            26,
+            26,
+            26
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.2809,
+        "document_count": 3,
+        "graph_count": 3,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "complete",
+        "question_id": "Q10",
+        "question": "Why is an attendance policy important?",
+        "category": "attendance",
+        "expected_pages": [
+            26
+        ],
+        "retrieved_pages": [
+            26,
+            26,
+            26
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.2864,
+        "document_count": 3,
+        "graph_count": 3,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    },
+    {
+        "configuration": "vector_only",
+        "question_id": "Q10",
+        "question": "Why is an attendance policy important?",
+        "category": "attendance",
+        "expected_pages": [
+            26
+        ],
+        "retrieved_pages": [
+            26,
+            26,
+            26,
+            4,
+            9
+        ],
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "reciprocal_rank_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "retrieval_time": 0.0148,
+        "document_count": 5,
+        "graph_count": 0,
+        "expanded_relationships": 0,
+        "final_expanded_relationships": 0,
+        "maximum_hop": 0
+    }
+]
